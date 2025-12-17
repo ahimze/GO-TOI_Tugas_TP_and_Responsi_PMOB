@@ -1,0 +1,50 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_review_item"
+    android:gravity="top">
+
+    <!-- ICON PERSON -->
+    <ImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_person"
+        android:tint="#555555"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- CONTENT -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- RATING -->
+        <RatingBar
+            android:id="@+id/ratingBarItem"
+            android:numStars="5"
+            android:stepSize="1"
+            android:isIndicator="true"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            style="?android:attr/ratingBarStyleSmall"
+            android:progressTint="#FFC107"
+            android:secondaryProgressTint="#FFC107"
+            android:indeterminateTint="#FFC107"/>
+
+
+        <!-- KOMENTAR -->
+        <TextView
+            android:id="@+id/tvComment"
+            android:text="Komentar pengguna"
+            android:textSize="14sp"
+            android:textColor="#333333"
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>
